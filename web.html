@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHA Citizen Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #006400;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #004d00;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #006400;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #008000;
+        }
+
+        footer {
+            background-color: #006400;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SHA Citizen Portal</h1>
+    <p>Access your Social Health Authority services easily</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#login">Login</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- Login Section -->
+    <div class="card" id="login">
+        <h2>Login to Your Account</h2>
+        <input type="text" placeholder="Enter ID Number"><br>
+        <input type="password" placeholder="Enter Password"><br>
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Services Section -->
+    <div class="card" id="services">
+        <h2>Available Services</h2>
+        <ul>
+            <li>✔ Check SHA Registration Status</li>
+            <li>✔ View Contributions</li>
+            <li>✔ Access Medical Cover Details</li>
+            <li>✔ Update Personal Information</li>
+        </ul>
+        <button onclick="alert('Service coming soon!')">Access Services</button>
+    </div>
+
+    <!-- Info Section -->
+    <div class="card">
+        <h2>About SHA</h2>
+        <p>
+            The Social Health Authority (SHA) provides healthcare services 
+            to all citizens, ensuring affordable and accessible medical care.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 SHA Kenya | All Rights Reserved</p>
+</footer>
+
+<script>
+    function login() {
+        alert("Login functionality will be connected to the system.");
+    }
+</script>
+
+</body>
+</html>
